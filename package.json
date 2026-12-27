@@ -1,0 +1,12 @@
+{
+  "name": "aviator-telegram-integration",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Zero-modification Telegram Bot API backend integration for Aviator Signal Analyzer Pro on Netlify",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  }
+}
