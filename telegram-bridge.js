@@ -1,7 +1,7 @@
 (function (globalScope) {
   'use strict';
 
-  const ENDPOINT = '/.netlify/functions/send-telegram';
+  const ENDPOINT = '/api/send-telegram';
   const STORAGE_KEY = 'aviator_tg_last_fingerprint';
   const SHOW_TOAST = true; // Set false for console/event-only confirmation.
   const TOAST_DURATION_MS = 4000;

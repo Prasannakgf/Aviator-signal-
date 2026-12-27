@@ -1,8 +1,8 @@
 {
-  "name": "aviator-telegram-integration",
+  "name": "aviator-telegram-vercel",
   "version": "1.0.0",
   "private": true,
-  "description": "Zero-modification Telegram Bot API backend integration for Aviator Signal Analyzer Pro on Netlify",
+  "description": "Zero-modification Telegram Bot API backend integration for Aviator Signal Analyzer Pro on Vercel",
   "engines": {
     "node": ">=18"
   },
